@@ -30,7 +30,7 @@ Each one has a short product write-up: the problem, the decisions I made and the
 
 - **Bun** runs, installs and tests TypeScript in one fast tool.
 - **Cloudflare** puts an app on the internet in one command, free for a demo.
-- **TanStack** (Start, Router, Query) gives me type-safe pages and data without the glue code.
+- **TanStack** (Start and Router) gives me type-safe pages and data without the glue code.
 - **uv** sets up Python projects and their dependencies in seconds, the same way every time.
 - **marimo** notebooks are plain Python files: they diff cleanly in review and run as apps.
 
