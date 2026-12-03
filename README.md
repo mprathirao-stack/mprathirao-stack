@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=2">
-  <img alt="Technical product manager who codes: data platforms, cloud cost, AI tooling." src="assets/banner-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=13">
+  <img alt="Technical product manager who codes. Three roles: cloud cost, every dollar of spend has an owner (2025 to 2026); controls and audit across 42 business units (2024); finance data, month-end close reconciled to source (2020 to 2023). Below, a terminal runs my projects: a payment reconciliation in Python, Polars and DuckDB, passing Python tests, then a TypeScript app serving its teams data as JSON from an API." src="assets/banner-light.svg?v=13" width="100%">
 </picture>
 
 I've spent 10+ years delivering enterprise data and governance platforms across finance, risk and
@@ -51,14 +51,10 @@ Each one has a short product write-up: the problem, the decisions I made and the
 
 Also fluent in <kbd>SQL</kbd> <kbd>Python</kbd> <kbd>Spark</kbd> <kbd>Iceberg</kbd> <kbd>Hive</kbd> <kbd>AWS</kbd>
 
-<details>
-<summary><b>Ask me about…</b></summary>
+#### Ask me about
 
 - Turning infrastructure spend into something each team owns, with a budget and a review.
 - Running a compliance audit across 42 business units without losing track of a single fix.
 - Reconciling finance data before month-end close, and proving it to an auditor.
-- When to use plain rules, when to use AI, and how to check the AI's work.
-
-</details>
 
 <!-- Banner: after editing assets/banner-*.svg, bump ?v= above so browsers fetch the new file. -->
