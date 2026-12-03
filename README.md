@@ -1,12 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Technical product manager who codes: data platforms, cloud cost, AI tooling. I own the roadmap, and I build the first working version myself." src="assets/banner-light.svg" width="100%">
+  <img alt="Technical product manager who codes: data platforms, cloud cost, AI tooling." src="assets/banner-light.svg" width="100%">
 </picture>
 
 I've spent 10+ years delivering enterprise data and governance platforms across finance, risk and
 infrastructure: cloud cost governance, information-security controls and compliance audits, and
-financial data reconciliation. I own the roadmap and the program, and I build working prototypes
-myself, so the conversation with engineering starts from something real.
+financial data reconciliation.
 
 > [!TIP]
 > **I'm looking for my next role** in technical program or product management: data platforms,
