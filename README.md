@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=13">
-  <img alt="Technical product manager who codes. Three roles: cloud cost, every dollar of spend has an owner (2025 to 2026); controls and audit across 42 business units (2024); finance data, month-end close reconciled to source (2020 to 2023). Below, a terminal runs my projects: a payment reconciliation in Python, Polars and DuckDB, passing Python tests, then a TypeScript app serving its teams data as JSON from an API." src="assets/banner-light.svg?v=13" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=14">
+  <img alt="Technical product manager who codes. Three roles: cloud cost, every dollar of spend has an owner (2025 to 2026); controls and audit across 42 business units (2024); finance data, month-end close reconciled to source (2020 to 2023). Below, a terminal runs my projects: a payment reconciliation in Python, Polars and DuckDB, passing Python tests, then a TypeScript app serving its teams data as JSON from an API." src="assets/banner-light.svg?v=14" width="100%">
 </picture>
 
 I've spent 10+ years delivering enterprise data and governance platforms across finance, risk and

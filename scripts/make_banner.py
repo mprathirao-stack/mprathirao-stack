@@ -19,8 +19,8 @@ from pathlib import Path
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 FONT = (
-    Path(__file__).resolve().parent / "fonts" / "geist-latin.woff2"
-)  # my site's typeface; SIL OFL 1.1 (fonts/OFL.txt)
+    Path(__file__).resolve().parent / "fonts" / "SchibstedGrotesk.ttf"
+)  # SIL OFL 1.1 (fonts/OFL.txt)
 
 # Colours from my site (mprathi.com, its light and dark theme tokens), converted from OKLCH to hex.
 THEMES = {
@@ -46,7 +46,7 @@ THEMES = {
     },
 }
 
-SANS = 'Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif'
+SANS = '"Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif'
 MONO = 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace'
 
 CARD_W, CARD_H, GAP = 378, 236, 30
@@ -206,7 +206,7 @@ def terminal(t: float) -> tuple[str, str, float]:
 
 
 def font_face(svg: str) -> str:
-    """Geist cut down to the characters this banner uses, inlined (an SVG shown as an image can't load web fonts)."""
+    """Schibsted Grotesk cut down to the characters this banner uses, inlined (an SVG shown as an image can't load web fonts)."""
     chars = "".join(
         sorted(set(html.unescape(re.sub(r"<[^>]+>", "", svg.split("</style>", 1)[1]))))
     )
@@ -228,7 +228,7 @@ def font_face(svg: str) -> str:
     )
     data = base64.b64encode(out.read_bytes()).decode()
     out.unlink()
-    return f"@font-face {{ font-family: Geist; font-weight: 100 900; src: url(data:font/woff2;base64,{data}) format('woff2'); }}"
+    return f"@font-face {{ font-family: \"Schibsted Grotesk\"; font-weight: 400 900; src: url(data:font/woff2;base64,{data}) format('woff2'); }}"
 
 
 def banner(c: dict[str, str]) -> str:
