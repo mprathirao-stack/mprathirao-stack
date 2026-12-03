@@ -1,13 +1,16 @@
-### Technical product manager who codes
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Technical product manager who codes: data platforms, cloud cost, AI tooling. I own the roadmap, and I build the first working version myself." src="assets/banner-light.svg" width="100%">
+</picture>
 
 I've spent 10+ years delivering enterprise data and governance platforms across finance, risk and
 infrastructure: cloud cost governance, information-security controls and compliance audits, and
 financial data reconciliation. I own the roadmap and the program, and I build working prototypes
 myself, so the conversation with engineering starts from something real.
 
-**I'm looking for my next role** in technical program or product management: data platforms,
-cloud cost and FinOps, AI/ML platforms, risk and controls.
-👉 **[mprathi.com](https://mprathi.com)**
+> [!TIP]
+> **I'm looking for my next role** in technical program or product management: data platforms,
+> cloud cost and FinOps, AI/ML platforms, risk and controls. 👉 **[mprathi.com](https://mprathi.com)**
 
 #### What I've built
 
@@ -17,6 +20,19 @@ cloud cost and FinOps, AI/ML platforms, risk and controls.
 - **[ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)**: scores a job posting's ghost-job risk, with a plain-English reason behind every red flag.
 
 Each one has a short product write-up: the problem, the decisions I made and their trade-offs, and the results.
+
+#### What I'm shipping
+
+<!-- shipping:start -->
+- **Dec 3** · 🚀 Released [v1.0.0: rules engine and checker page](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.0.0) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
+- **Dec 3** · 🚀 Released [v1.0.0: gap map with PDF upload and guardrails](https://github.com/mprathirao-stack/jd-resume-gap-map/releases/tag/v1.0.0) in [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map)
+- **Dec 3** · 🚀 Released [v1.0.0: one month, reconciled end to end](https://github.com/mprathirao-stack/payment-reconciliation/releases/tag/v1.0.0) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
+- **Dec 3** · 🚀 Released [v1.0.0: the six screens, on tested rules](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.0.0) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
+- **Dec 3** · ✅ Merged [Draw the README diagrams with Mermaid](https://github.com/mprathirao-stack/cx-review-insights/pull/1) in 9 repos
+- **Dec 3** · ✅ Merged [Ready for the first deploy: link previews, app icon, phone layout](https://github.com/mprathirao-stack/ghost-job-detector/pull/11) in 4 repos
+<!-- shipping:end -->
+
+<sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
 
 #### Tools I love, because they make my life easier
 
@@ -34,4 +50,14 @@ Each one has a short product write-up: the problem, the decisions I made and the
 - **uv** sets up Python projects and their dependencies in seconds, the same way every time.
 - **marimo** notebooks are plain Python files: they diff cleanly in review and run as apps.
 
-Also fluent in SQL, Python, Spark, Iceberg, Hive and AWS.
+Also fluent in <kbd>SQL</kbd> <kbd>Python</kbd> <kbd>Spark</kbd> <kbd>Iceberg</kbd> <kbd>Hive</kbd> <kbd>AWS</kbd>
+
+<details>
+<summary><b>Ask me about…</b></summary>
+
+- Turning infrastructure spend into something each team owns, with a budget and a review.
+- Running a compliance audit across 42 business units without losing track of a single fix.
+- Reconciling finance data before month-end close, and proving it to an auditor.
+- When to use plain rules, when to use AI, and how to check the AI's work.
+
+</details>
