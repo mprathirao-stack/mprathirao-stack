@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Technical product manager who codes: data platforms, cloud cost, AI tooling." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=2">
+  <img alt="Technical product manager who codes: data platforms, cloud cost, AI tooling." src="assets/banner-light.svg?v=2" width="100%">
 </picture>
 
 I've spent 10+ years delivering enterprise data and governance platforms across finance, risk and
@@ -60,3 +60,5 @@ Also fluent in <kbd>SQL</kbd> <kbd>Python</kbd> <kbd>Spark</kbd> <kbd>Iceberg</k
 - When to use plain rules, when to use AI, and how to check the AI's work.
 
 </details>
+
+<!-- Banner: after editing assets/banner-*.svg, bump ?v= above so browsers fetch the new file. -->
