@@ -23,12 +23,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
-- **Dec 4** · ✅ Merged [Pre-deploy polish: fewer false positives, green flags, score guide, copy result](https://github.com/mprathirao-stack/ghost-job-detector/pull/12) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
-- **Dec 4** · ✅ Merged [Pre-deploy polish: sample replay, prompt guards, quote check, Copy as Markdown](https://github.com/mprathirao-stack/jd-resume-gap-map/pull/13) in [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map)
-- **Dec 4** · ✅ Merged [Pre-deploy polish: safe uploads, currency labels, phone tabs, work list](https://github.com/mprathirao-stack/payment-reconciliation/pull/11) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
-- **Dec 4** · ✅ Merged [Pre-deploy polish: first-visit guide, team filter and CSV, real 404s, reset fix](https://github.com/mprathirao-stack/s3-cost-governance/pull/15) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
-- **Dec 3** · 🚀 Released [v1.0.0: rules engine and checker page](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.0.0) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
-- **Dec 3** · 🚀 Released [v1.0.0: gap map with PDF upload and guardrails](https://github.com/mprathirao-stack/jd-resume-gap-map/releases/tag/v1.0.0) in [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map)
+- **Dec 5** · 🚀 Released [v1.1.0: live demo at ghostjobs.mprathi.com](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.1.0) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
+- **Dec 5** · 🚀 Released [v1.1.0: live demo at gapmap.mprathi.com](https://github.com/mprathirao-stack/jd-resume-gap-map/releases/tag/v1.1.0) in [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map)
+- **Dec 5** · 🚀 Released [v1.1.0: live demo at recon.mprathi.com](https://github.com/mprathirao-stack/payment-reconciliation/releases/tag/v1.1.0) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
+- **Dec 5** · 🚀 Released [v1.3.1: drop the as-of date](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.3.1) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
+- **Dec 5** · 🚀 Released [v1.3.0: iceberg identity, faces with names, TanStack Form](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.3.0) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
+- **Dec 5** · 🚀 Released [v1.2.0: looks like a working tool, not a template](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.2.0) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
