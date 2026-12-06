@@ -23,12 +23,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 6** · 🚀 Released [v1.4.1: Open shows the sample file](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.4.1) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
 - **Dec 6** · 🚀 Released [v1.4.0: import from AWS exports](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.4.0) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
+- **Dec 6** · ✅ Merged [Open shows the sample file instead of downloading it](https://github.com/mprathirao-stack/s3-cost-governance/pull/23) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
 - **Dec 6** · ✅ Merged [M3: import AWS Cost and Usage Report and Storage Lens exports (mock files)](https://github.com/mprathirao-stack/s3-cost-governance/pull/21) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
 - **Dec 5** · 🚀 Released [v1.1.0: live demo at ghostjobs.mprathi.com](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.1.0) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 5** · 🚀 Released [v1.1.0: live demo at gapmap.mprathi.com](https://github.com/mprathirao-stack/jd-resume-gap-map/releases/tag/v1.1.0) in [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map)
-- **Dec 5** · 🚀 Released [v1.1.0: live demo at recon.mprathi.com](https://github.com/mprathirao-stack/payment-reconciliation/releases/tag/v1.1.0) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
-- **Dec 5** · 🚀 Released [v1.3.1: drop the as-of date](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.3.1) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
