@@ -23,12 +23,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 7** · 🚀 Released [v1.3.0: save a check and share it by link](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.3.0) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 7** · 🚀 Released [v1.2.0: its own look](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.2.0) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector), [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map), [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
 - **Dec 7** · 🚀 Released [v1.2.1: a loading screen that says what is happening](https://github.com/mprathirao-stack/payment-reconciliation/releases/tag/v1.2.1) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
 - **Dec 7** · 🚀 Released [v1.5.0: iceberg mascot](https://github.com/mprathirao-stack/s3-cost-governance/releases/tag/v1.5.0) in [s3-cost-governance](https://github.com/mprathirao-stack/s3-cost-governance)
+- **Dec 7** · ✅ Merged [Saved checks: save a result and share it by link](https://github.com/mprathirao-stack/ghost-job-detector/pull/15) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 7** · ✅ Merged [Own brand: posting-ghost mascot, indigo palette, drawn risk bands](https://github.com/mprathirao-stack/ghost-job-detector/pull/14) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
-- **Dec 7** · ✅ Merged [Own brand: résumé-page mascot, teal palette, highlighted quotes](https://github.com/mprathirao-stack/jd-resume-gap-map/pull/15) in [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map)
-- **Dec 7** · ✅ Merged [Loading screen: say what is happening during the first-visit download](https://github.com/mprathirao-stack/payment-reconciliation/pull/14) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
