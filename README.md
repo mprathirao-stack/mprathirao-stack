@@ -23,12 +23,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 9** · 🚀 Released [v0.1.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.1.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 9** · 🚀 Released [v1.4.0](https://github.com/mprathirao-stack/payment-reconciliation/releases/tag/v1.4.0) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
+- **Dec 9** · ✅ Merged [Make the first CI run pass](https://github.com/mprathirao-stack/grumble-data-platform/pull/1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 9** · ✅ Merged [Carry open breaks between runs, and a close pack for sign-off](https://github.com/mprathirao-stack/payment-reconciliation/pull/17) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
 - **Dec 8** · 🚀 Released [v1.4.0](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.0) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 8** · 🚀 Released [v1.3.1](https://github.com/mprathirao-stack/payment-reconciliation/releases/tag/v1.3.1) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
-- **Dec 8** · ✅ Merged [Requisition-number green flag, with the 30-point green cap enforced in code](https://github.com/mprathirao-stack/ghost-job-detector/pull/16) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
-- **Dec 8** · ✅ Merged [README: list break ageing under What's next](https://github.com/mprathirao-stack/payment-reconciliation/pull/16) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
