@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 10** · 🚀 Released [v0.6.2](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.6.2) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.6.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.6.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.6.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.6.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.5.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.5.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.4.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.4.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · 🚀 Released [v0.3.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.3.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · ✅ Merged [Published dbt docs name no local folder](https://github.com/mprathirao-stack/grumble-data-platform/pull/10) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 10** · ✅ Merged [Cross-check the API against a same-day copy of the bulk file](https://github.com/mprathirao-stack/grumble-data-platform/pull/11) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
