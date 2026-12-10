@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 10** · 🚀 Released [v0.3.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.3.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.3.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.3.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.2.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.2.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.2.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.2.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 10** · ✅ Merged [Fix: the site showed 0 of 46 tests passing](https://github.com/mprathirao-stack/grumble-data-platform/pull/6) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · ✅ Merged [Daily API pull with dlt, reconciled against the bulk file](https://github.com/mprathirao-stack/grumble-data-platform/pull/5) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · ✅ Merged [Fix: selected snapshot pair unreadable while hovered](https://github.com/mprathirao-stack/grumble-data-platform/pull/4) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · ✅ Merged [History: backfilled snapshots, a type 2 complaint history, hosted dbt docs](https://github.com/mprathirao-stack/grumble-data-platform/pull/3) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
