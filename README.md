@@ -27,9 +27,9 @@ Each one has a short product write-up: the problem, the decisions I made and the
 - **Dec 10** · 🚀 Released [v1.4.3: Retake README screenshots to show the current wording](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.3) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 10** · 🚀 Released [v1.4.2: Social preview card: plain headline in place of the slogan](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.2) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector), [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
 - **Dec 10** · 🚀 Released [v1.4.1: Plain, accurate wording in the README, docs and app text](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.1) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector), [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
+- **Dec 10** · 🚀 Released [v0.11.1: Docs: current counts, enforcement actions, and the roadmap's real state](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.11.0: Enforcement actions: fetch, parse, and match to complaint companies](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.10.0: A spec for each table the site and findings report read](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.10.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · 🚀 Released [v0.9.0: Link previews](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.9.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
