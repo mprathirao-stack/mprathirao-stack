@@ -27,9 +27,9 @@ Each one has a short product write-up: the problem, the decisions I made and the
 - **Dec 10** · 🚀 Released [v1.4.3](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.3) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 10** · 🚀 Released [v1.4.2](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.2) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector), [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
 - **Dec 10** · 🚀 Released [v1.4.1](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.1) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector), [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
+- **Dec 10** · 🚀 Released [v0.9.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.9.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.8.3](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.8.3) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.8.2](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.8.2) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · 🚀 Released [v0.8.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.8.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
