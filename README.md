@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 10** · 🚀 Released [v0.2.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.2.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.2.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.2.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 10** · ✅ Merged [Fix: selected snapshot pair unreadable while hovered](https://github.com/mprathirao-stack/grumble-data-platform/pull/4) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · ✅ Merged [History: backfilled snapshots, a type 2 complaint history, hosted dbt docs](https://github.com/mprathirao-stack/grumble-data-platform/pull/3) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 9** · 🚀 Released [v0.1.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.1.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 9** · 🚀 Released [v0.1.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.1.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 9** · 🚀 Released [v1.4.0](https://github.com/mprathirao-stack/payment-reconciliation/releases/tag/v1.4.0) in [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
-- **Dec 9** · ✅ Merged [Fix: charts stayed invisible on the live site](https://github.com/mprathirao-stack/grumble-data-platform/pull/2) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
