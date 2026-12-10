@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 10** · 🚀 Released [v0.5.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.5.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.4.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.4.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.3.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.3.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.3.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.3.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v0.2.1](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.2.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · 🚀 Released [v0.2.0](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.2.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 10** · ✅ Merged [Bronze as an Apache Iceberg table, with time travel in dbt](https://github.com/mprathirao-stack/grumble-data-platform/pull/7) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 10** · ✅ Merged [Findings report: what the complaints show](https://github.com/mprathirao-stack/grumble-data-platform/pull/8) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
