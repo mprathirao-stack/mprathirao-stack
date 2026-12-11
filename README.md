@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 11** · 🚀 Released [v0.11.4: Show the enforcement step on the status page](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.4) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 11** · 🚀 Released [v0.11.3: A guide to every page and every data concept in the project](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.3) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 11** · ✅ Merged [Show the enforcement step on the status page](https://github.com/mprathirao-stack/grumble-data-platform/pull/72) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 11** · ✅ Merged [A guide to every page and every data concept in the project](https://github.com/mprathirao-stack/grumble-data-platform/pull/71) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 10** · 🚀 Released [v1.4.3: Retake README screenshots to show the current wording](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.3) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 10** · 🚀 Released [v1.4.2: Social preview card: plain headline in place of the slogan](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.2) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector), [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
-- **Dec 10** · 🚀 Released [v1.4.1: Plain, accurate wording in the README, docs and app text](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.1) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector), [payment-reconciliation](https://github.com/mprathirao-stack/payment-reconciliation)
-- **Dec 10** · 🚀 Released [v0.11.2: Roadmap by data role, with an issue for every idea](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.2) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
