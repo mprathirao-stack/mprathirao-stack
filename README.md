@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 12** · 🚀 Released [v1.0.1: Serve the 404 page; steadier Lighthouse runs in CI](https://github.com/mprathirao-stack/personal-trainer-site/releases/tag/v1.0.1) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
+- **Dec 12** · 🚀 Released [v1.0.0: First release](https://github.com/mprathirao-stack/personal-trainer-site/releases/tag/v1.0.0) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
+- **Dec 12** · ✅ Merged [Serve the 404 page; steadier Lighthouse runs in CI](https://github.com/mprathirao-stack/personal-trainer-site/pull/2) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
+- **Dec 12** · ✅ Merged [First release: pages, prices, AI-reader files, tests and CI](https://github.com/mprathirao-stack/personal-trainer-site/pull/1) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
 - **Dec 11** · 🚀 Released [v1.4.4: Keep the docs about the project](https://github.com/mprathirao-stack/ghost-job-detector/releases/tag/v1.4.4) in [ghost-job-detector](https://github.com/mprathirao-stack/ghost-job-detector)
 - **Dec 11** · 🚀 Released [v0.11.6: Keep the docs about the project](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.6) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 11** · 🚀 Released [v0.11.5: About the data: a clear page on the CFPB database](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.5) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 11** · 🚀 Released [v0.11.4: Show the enforcement step on the status page](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.4) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 11** · 🚀 Released [v0.11.3: A guide to every page and every data concept in the project](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.3) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 11** · 🚀 Released [v1.3.5: Keep the docs about the project](https://github.com/mprathirao-stack/jd-resume-gap-map/releases/tag/v1.3.5) in [jd-resume-gap-map](https://github.com/mprathirao-stack/jd-resume-gap-map)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
