@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 14** · 🚀 Released [v0.29.0: Metrics defined once in a dbt MetricFlow semantic layer (#57)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.29.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.28.0: SQL on the published tables, in the browser (#37)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.28.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.27.0: Coming soon badges for data not published yet](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.27.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.26.1: Tidy the site navigation](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.26.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.26.0: Downloads of every published table in Parquet and CSV (#38)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.26.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · 🚀 Released [v0.25.0: Early-warning signal, backtested against enforcement actions (#56)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.25.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · ✅ Merged [SQL on the published tables, in the browser (#37)](https://github.com/mprathirao-stack/grumble-data-platform/pull/104) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 14** · ✅ Merged [Metrics defined once in a dbt MetricFlow semantic layer (#57)](https://github.com/mprathirao-stack/grumble-data-platform/pull/105) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
