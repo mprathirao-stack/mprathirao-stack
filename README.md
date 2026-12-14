@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 14** · 🚀 Released [v0.27.0: Coming soon badges for data not published yet](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.27.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.26.1: Tidy the site navigation](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.26.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.26.0: Downloads of every published table in Parquet and CSV (#38)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.26.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.25.0: Early-warning signal, backtested against enforcement actions (#56)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.25.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.24.0: Fair comparisons: states per 100,000 people, banks per $1 billion of deposits (#55)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.24.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · 🚀 Released [v0.23.0: Effect sizes and intervals for every comparison in the findings report (#54)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.23.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · ✅ Merged [Tidy the site navigation](https://github.com/mprathirao-stack/grumble-data-platform/pull/102) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 14** · ✅ Merged [Coming soon badges for data not published yet](https://github.com/mprathirao-stack/grumble-data-platform/pull/103) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
