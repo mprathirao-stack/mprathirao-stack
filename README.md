@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 14** · 🚀 Released [v0.16.0: Time and disk per run, and a measured build speed-up (#52)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.16.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.15.0: Headline numbers from today's file, not the weekly copy](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.15.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.14.0: Restore drill: bring an archived zip back and rebuild bronze from it](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.14.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.13.0: Separate dev and production data](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.13.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.12.1: Test that running the same day twice gives the same result](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.12.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · 🚀 Released [v0.12.0: Refuse a bulk copy with far fewer complaints than the last](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.12.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · ✅ Merged [Headline numbers from today's file, not the weekly copy](https://github.com/mprathirao-stack/grumble-data-platform/pull/87) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 14** · ✅ Merged [Time and disk per run, and a measured build speed-up (#52)](https://github.com/mprathirao-stack/grumble-data-platform/pull/88) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
