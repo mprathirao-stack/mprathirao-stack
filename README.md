@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 14** · 🚀 Released [v0.23.0: Effect sizes and intervals for every comparison in the findings report (#54)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.23.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.22.0: Company pages: complaints, share, timely responses and actions on one timeline (#53)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.22.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.21.0: Ask the enforcement orders, with cited answers (#76)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.21.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.20.0: Search the enforcement orders by keyword, meaning and both (#75)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.20.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.19.0: Complaints before each enforcement action, against peer companies (#36)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.19.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · 🚀 Released [v0.18.0: Read the enforcement orders with a local model, checked by a second (#62)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.18.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · ✅ Merged [Company pages: complaints, share, timely responses and actions on one timeline (#53)](https://github.com/mprathirao-stack/grumble-data-platform/pull/97) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 14** · ✅ Merged [Effect sizes and intervals for every comparison in the findings report (#54)](https://github.com/mprathirao-stack/grumble-data-platform/pull/98) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
