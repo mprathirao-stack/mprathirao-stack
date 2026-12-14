@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 14** · 🚀 Released [v0.12.0: Refuse a bulk copy with far fewer complaints than the last](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.12.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · 🚀 Released [v0.11.7: Roadmap: a first AI slice, and five new AI issues](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.11.7) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 14** · ✅ Merged [Refuse a bulk copy with far fewer complaints than the last](https://github.com/mprathirao-stack/grumble-data-platform/pull/81) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 14** · ✅ Merged [Roadmap: a first AI slice, and five new AI issues](https://github.com/mprathirao-stack/grumble-data-platform/pull/80) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 12** · 🚀 Released [v1.0.1: Serve the 404 page; steadier Lighthouse runs in CI](https://github.com/mprathirao-stack/personal-trainer-site/releases/tag/v1.0.1) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
 - **Dec 12** · 🚀 Released [v1.0.0: First release](https://github.com/mprathirao-stack/personal-trainer-site/releases/tag/v1.0.0) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
-- **Dec 12** · ✅ Merged [Serve the 404 page; steadier Lighthouse runs in CI](https://github.com/mprathirao-stack/personal-trainer-site/pull/2) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
-- **Dec 12** · ✅ Merged [First release: pages, prices, AI-reader files, tests and CI](https://github.com/mprathirao-stack/personal-trainer-site/pull/1) in [personal-trainer-site](https://github.com/mprathirao-stack/personal-trainer-site)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
