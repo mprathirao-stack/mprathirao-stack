@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 15** · 🚀 Released [v0.32.0: Predict late responses, tested against the company's recent late rate (#40)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.32.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.31.0: Forecast daily complaint volume against a naive baseline (#41)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.31.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.30.0: Dashboard on the semantic layer (#58)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.30.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 15** · ✅ Merged [Predict late responses, tested against the company's recent late rate (#40)](https://github.com/mprathirao-stack/grumble-data-platform/pull/108) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · ✅ Merged [Forecast daily complaint volume against a naive baseline (#41)](https://github.com/mprathirao-stack/grumble-data-platform/pull/107) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · ✅ Merged [Dashboard on the semantic layer (#58)](https://github.com/mprathirao-stack/grumble-data-platform/pull/106) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · 🚀 Released [v0.29.0: Metrics defined once in a dbt MetricFlow semantic layer (#57)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.29.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 14** · 🚀 Released [v0.28.0: SQL on the published tables, in the browser (#37)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.28.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
