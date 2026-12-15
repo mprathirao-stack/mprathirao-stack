@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 15** · 🚀 Released [v0.41.0: Incident drafts on the status page (#77)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.41.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.40.0: Store each copy of the bulk file as its changes (#32)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.40.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.39.0: Written summary on each company page (#78)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.39.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.38.0: Ask Grumble: plain-English questions through the semantic layer (#64)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.38.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.37.0: Themes in the enforcement actions (#63)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.37.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.36.1: Milestone results for M4 to M6](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.36.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · ✅ Merged [Store each copy of the bulk file as its changes (#32)](https://github.com/mprathirao-stack/grumble-data-platform/pull/117) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 15** · ✅ Merged [Incident drafts on the status page (#77)](https://github.com/mprathirao-stack/grumble-data-platform/pull/119) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
