@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 15** · 🚀 Released [v0.36.1: Milestone results for M4 to M6](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.36.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.36.0: Group companies by their complaint profile (#61)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.36.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.35.0: Link company names with Splink (#42)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.35.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.34.0: Score late-response risk daily, with calibration and drift checks (#60)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.34.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.33.0: Track experiments in MLflow and add a model card (#59)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.33.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.32.0: Predict late responses, tested against the company's recent late rate (#40)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.32.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · ✅ Merged [Group companies by their complaint profile (#61)](https://github.com/mprathirao-stack/grumble-data-platform/pull/112) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 15** · ✅ Merged [Milestone results for M4 to M6](https://github.com/mprathirao-stack/grumble-data-platform/pull/113) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
