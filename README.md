@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 15** · 🚀 Released [v0.44.0: The complaint history as a PySpark job, on Sail and Spark (#65)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.44.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.43.0: Engine benchmark: DuckDB, Polars, Sail, and Spark in CI (#33)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.43.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.42.0: Go on without the CFPB bulk file for up to 7 days when it's missing](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.42.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.41.0: Incident drafts on the status page (#77)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.41.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.40.0: Store each copy of the bulk file as its changes (#32)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.40.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.39.0: Written summary on each company page (#78)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.39.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · ✅ Merged [Engine benchmark: DuckDB, Polars, Sail, and Spark in CI (#33)](https://github.com/mprathirao-stack/grumble-data-platform/pull/121) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 15** · ✅ Merged [The complaint history as a PySpark job, on Sail and Spark (#65)](https://github.com/mprathirao-stack/grumble-data-platform/pull/122) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
