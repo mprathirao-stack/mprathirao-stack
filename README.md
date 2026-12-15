@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 15** · 🚀 Released [v0.47.0: Replay daily changes as events through Kafka (#68)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.47.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.46.1: Lineage gaps: an owner on every table, columns for every source, test events explained](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.46.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.46.0: Lineage: OpenLineage from Airflow and dbt, and a catalog in OpenMetadata (#67)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.46.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.45.0: The lake on S3 storage behind an Iceberg REST catalog (#66)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.45.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 15** · 🚀 Released [v0.44.0: The complaint history as a PySpark job, on Sail and Spark (#65)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.44.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.43.0: Engine benchmark: DuckDB, Polars, Sail, and Spark in CI (#33)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.43.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · ✅ Merged [Lineage gaps: an owner on every table, columns for every source, test events explained](https://github.com/mprathirao-stack/grumble-data-platform/pull/125) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 15** · ✅ Merged [Replay daily changes as events through Kafka (#68)](https://github.com/mprathirao-stack/grumble-data-platform/pull/126) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
