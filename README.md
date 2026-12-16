@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
-- **Dec 15** · 🚀 Released [v0.47.0: Replay daily changes as events through Kafka (#68)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.47.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.46.1: Lineage gaps: an owner on every table, columns for every source, test events explained](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.46.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.46.0: Lineage: OpenLineage from Airflow and dbt, and a catalog in OpenMetadata (#67)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.46.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.45.0: The lake on S3 storage behind an Iceberg REST catalog (#66)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.45.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · 🚀 Released [v0.44.0: The complaint history as a PySpark job, on Sail and Spark (#65)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.44.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 15** · ✅ Merged [Replay daily changes as events through Kafka (#68)](https://github.com/mprathirao-stack/grumble-data-platform/pull/126) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 16** · 🚀 Released [v0.48.0: Approval desk in the site's design, and fixes from a review](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.48.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 16** · ✅ Merged [Approval desk in the site's design, and fixes from a review](https://github.com/mprathirao-stack/grumble-data-platform/pull/142) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 16** · ✅ Merged [Reader form: was this page useful?](https://github.com/mprathirao-stack/grumble-data-platform/pull/141) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 16** · ✅ Merged [Coding agent: proposes a change, never runs it](https://github.com/mprathirao-stack/grumble-data-platform/pull/140) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 16** · ✅ Merged [AI reviewers, and feedback grouped into draft issues](https://github.com/mprathirao-stack/grumble-data-platform/pull/139) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 16** · ✅ Merged [PRD partner: drafts a person accepts section by section](https://github.com/mprathirao-stack/grumble-data-platform/pull/138) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
