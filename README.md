@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 16** · 🚀 Released [v0.53.1: Say what counts as answered on time on the dashboard (#152)](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.53.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 16** · 🚀 Released [v0.53.0: Skip to content link, and AI reviewers that see the whole page](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.53.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 16** · 🚀 Released [v0.52.1: Requirements for reader and AI reviewer feedback](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.52.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 16** · 🚀 Released [v0.52.0: Show the findings report inside the site](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.52.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 16** · 🚀 Released [v0.51.0: SQL page: suggestions and coloured queries](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.51.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 16** · 🚀 Released [v0.50.2: Load a page again when its scripts are missing right after a release](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.50.2) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 16** · ✅ Merged [Skip to content link, and AI reviewers that see the whole page](https://github.com/mprathirao-stack/grumble-data-platform/pull/151) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 16** · ✅ Merged [Say what counts as answered on time on the dashboard (#152)](https://github.com/mprathirao-stack/grumble-data-platform/pull/153) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
