@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 17** · 🚀 Released [v0.60.0: Explain the project from scratch, and stop on unexpected timely answers](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.60.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.59.0: Explain the approval desk, and say when a page is slow to load](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.59.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.58.0: Show the harder transformations, fix misread amounts, say the AI is self-hosted](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.58.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.57.0: Show complaints from raw to finished, explain every page and link the code](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.57.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.56.0: Findings report: the site's own style, and a button that shows the code](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.56.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 17** · ✅ Merged [Explain the approval desk, and say when a page is slow to load](https://github.com/mprathirao-stack/grumble-data-platform/pull/163) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 17** · ✅ Merged [Show the harder transformations, fix misread amounts, say the AI is self-hosted](https://github.com/mprathirao-stack/grumble-data-platform/pull/162) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 17** · ✅ Merged [Explain the project from scratch, and stop on unexpected timely answers](https://github.com/mprathirao-stack/grumble-data-platform/pull/164) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
