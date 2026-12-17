@@ -24,12 +24,12 @@ Each one has a short product write-up: the problem, the decisions I made and the
 #### What I'm shipping
 
 <!-- shipping:start -->
+- **Dec 17** · 🚀 Released [v0.60.3: Show cases on the Complaints page without company names](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.60.3) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.60.2: Correct amounts shared between enforcement actions and finish the neutral wording](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.60.2) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.60.1: Use neutral, attributed wording about companies and complaints](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.60.1) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.60.0: Explain the project from scratch, and stop on unexpected timely answers](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.60.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 - **Dec 17** · 🚀 Released [v0.59.0: Explain the approval desk, and say when a page is slow to load](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.59.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 17** · 🚀 Released [v0.58.0: Show the harder transformations, fix misread amounts, say the AI is self-hosted](https://github.com/mprathirao-stack/grumble-data-platform/releases/tag/v0.58.0) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
-- **Dec 17** · ✅ Merged [Correct amounts shared between enforcement actions and finish the neutral wording](https://github.com/mprathirao-stack/grumble-data-platform/pull/166) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
+- **Dec 17** · ✅ Merged [Show cases on the Complaints page without company names](https://github.com/mprathirao-stack/grumble-data-platform/pull/167) in [grumble-data-platform](https://github.com/mprathirao-stack/grumble-data-platform)
 <!-- shipping:end -->
 
 <sub>Updated daily from my repos' releases and merged pull requests, by a [small script](scripts/shipping.py).</sub>
